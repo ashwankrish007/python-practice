@@ -1,7 +1,6 @@
 
 def total_runs(*scores):
-    if scores==0:
-        return 0
+   
     Sum=0
     for i in scores:
         Sum+=i
