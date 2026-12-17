@@ -1,0 +1,7 @@
+batter,team,runs,balls
+Gill,GT,58,36
+Buttler,GT,21,12
+
+Samson,RR,64,40
+Jaiswal,RR,39,25
+Gill,GT,7,9

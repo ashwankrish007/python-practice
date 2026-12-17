@@ -1,0 +1,5 @@
+Kohli 82 (53) SR 154.72
+Rohit 45 (38) SR 118.42
+Gill 12 (15) SR 80.0
+Kohli 101 (64) SR 157.81
+Total runs: 240
