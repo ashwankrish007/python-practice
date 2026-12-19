@@ -42,12 +42,12 @@ with open ("data/team_totals.txt","w") as file:
         if tscore==best_total:
             best_team=tname
     for team,tot in team_total.items():
-        file.write(f"{team} {tot}")
+        file.write(f"{team} {tot}\n")
     file.write(f"Highest team: {best_team} {best_total}\n")
 print(f"Best strike rate: {Hstrike_name} {best_rate}")
-print(f"Worst strike rate: {Wstrike_name} {worst_rate}")
+print(f"Lowest strike rate: {Wstrike_name} {worst_rate}")
 with open("data/log.txt","a") as file:
-    file.write(f"Log : {len(lines)} rows, {len(team_total)}teams\n")
+    file.write(f"Log: {len(lines)} rows, {len(team_total)} teams\n")
         
 
     
