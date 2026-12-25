@@ -2,7 +2,7 @@ def total_runs(rows):
     run_total=0
   
     for row in rows:
-        try:
+        try:    
             x=row.split(",")
 
             run=int(x[1])

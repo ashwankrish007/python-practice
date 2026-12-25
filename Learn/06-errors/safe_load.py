@@ -18,6 +18,7 @@ paths =["../05-files/data/innings.txt","data/nope.txt"]
 for path in paths:
     lines=load_lines(path)
     print(f"{path}: {len(lines)} lines")
+    
 
    
             
